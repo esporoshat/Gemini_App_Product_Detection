@@ -12,9 +12,6 @@ import warnings
 import base64
 import os
 
-# Suppress harmless ScriptRunContext warnings from background threads
-warnings.filterwarnings("ignore", message=".*missing ScriptRunContext.*")
-warnings.filterwarnings("ignore", category=UserWarning, module="streamlit")
 
 # ===================== CONFIGURATION =====================
 # Set these via environment variables or edit the defaults below.
